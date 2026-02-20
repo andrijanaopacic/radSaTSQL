@@ -1,0 +1,11 @@
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\bin\Debug\net8.0\Domen.deps.json
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\bin\Debug\net8.0\Domen.dll
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\bin\Debug\net8.0\Domen.pdb
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\obj\Debug\net8.0\Domen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\obj\Debug\net8.0\Domen.AssemblyInfoInputs.cache
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\obj\Debug\net8.0\Domen.AssemblyInfo.cs
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\obj\Debug\net8.0\Domen.csproj.CoreCompileInputs.cache
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\obj\Debug\net8.0\Domen.dll
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\obj\Debug\net8.0\refint\Domen.dll
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\obj\Debug\net8.0\Domen.pdb
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\Domen\obj\Debug\net8.0\ref\Domen.dll

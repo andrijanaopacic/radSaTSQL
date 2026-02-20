@@ -1,0 +1,15 @@
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\bin\Debug\net8.0\BrokerBazePodataka.deps.json
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\bin\Debug\net8.0\BrokerBazePodataka.dll
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\bin\Debug\net8.0\BrokerBazePodataka.pdb
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\bin\Debug\net8.0\Domen.dll
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\bin\Debug\net8.0\Domen.pdb
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\BrokerBazePodataka.csproj.AssemblyReference.cache
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\BrokerBazePodataka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\BrokerBazePodataka.AssemblyInfoInputs.cache
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\BrokerBazePodataka.AssemblyInfo.cs
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\BrokerBazePodataka.csproj.CoreCompileInputs.cache
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\BrokerBa.DEE5D1A1.Up2Date
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\BrokerBazePodataka.dll
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\refint\BrokerBazePodataka.dll
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\BrokerBazePodataka.pdb
+C:\Users\jovan\OneDrive\Radna površina\SILAB\PREDMETI\PROGRAMIRANJE REPOZITORIJUMA PODATAKA\C# i TSQL\PRP_Termin_10\BrokerBazePodataka\obj\Debug\net8.0\ref\BrokerBazePodataka.dll

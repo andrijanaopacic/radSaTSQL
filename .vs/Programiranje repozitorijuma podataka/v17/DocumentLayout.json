@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1355EF9-9269-4006-8898-139EA4A07E6A}|PRP_Termin_10\\PRP_Termin_10.csproj|c:\\users\\andrijana\\downloads\\prp_termin_10\\prp_termin_10\\prp_termin_10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1355EF9-9269-4006-8898-139EA4A07E6A}|PRP_Termin_10\\PRP_Termin_10.csproj|solutionrelative:prp_termin_10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A11E9C-B598-4638-94E4-10313F76B625}|BrokerBazePodataka\\BrokerBazePodataka.csproj|c:\\users\\andrijana\\downloads\\prp_termin_10\\prp_termin_10\\brokerbazepodataka\\broker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A11E9C-B598-4638-94E4-10313F76B625}|BrokerBazePodataka\\BrokerBazePodataka.csproj|solutionrelative:brokerbazepodataka\\broker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A11E9C-B598-4638-94E4-10313F76B625}|BrokerBazePodataka\\BrokerBazePodataka.csproj|c:\\users\\andrijana\\downloads\\prp_termin_10\\prp_termin_10\\brokerbazepodataka\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A11E9C-B598-4638-94E4-10313F76B625}|BrokerBazePodataka\\BrokerBazePodataka.csproj|solutionrelative:brokerbazepodataka\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31FB06CB-9587-4214-BFA6-04BE005A68BD}|Domen\\Domen.csproj|c:\\users\\andrijana\\downloads\\prp_termin_10\\prp_termin_10\\domen\\stanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31FB06CB-9587-4214-BFA6-04BE005A68BD}|Domen\\Domen.csproj|solutionrelative:domen\\stanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31FB06CB-9587-4214-BFA6-04BE005A68BD}|Domen\\Domen.csproj|c:\\users\\andrijana\\downloads\\prp_termin_10\\prp_termin_10\\domen\\prodavnica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31FB06CB-9587-4214-BFA6-04BE005A68BD}|Domen\\Domen.csproj|solutionrelative:domen\\prodavnica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31FB06CB-9587-4214-BFA6-04BE005A68BD}|Domen\\Domen.csproj|c:\\users\\andrijana\\downloads\\prp_termin_10\\prp_termin_10\\domen\\sediste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31FB06CB-9587-4214-BFA6-04BE005A68BD}|Domen\\Domen.csproj|solutionrelative:domen\\sediste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31FB06CB-9587-4214-BFA6-04BE005A68BD}|Domen\\Domen.csproj|c:\\users\\andrijana\\downloads\\prp_termin_10\\prp_termin_10\\domen\\proizvod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31FB06CB-9587-4214-BFA6-04BE005A68BD}|Domen\\Domen.csproj|solutionrelative:domen\\proizvod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbConnection.cs",
+              "DocumentMoniker": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\BrokerBazePodataka\\DbConnection.cs",
+              "RelativeDocumentMoniker": "BrokerBazePodataka\\DbConnection.cs",
+              "ToolTip": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\BrokerBazePodataka\\DbConnection.cs",
+              "RelativeToolTip": "BrokerBazePodataka\\DbConnection.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:43:41.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Stanje.cs",
+              "DocumentMoniker": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\Domen\\Stanje.cs",
+              "RelativeDocumentMoniker": "Domen\\Stanje.cs",
+              "ToolTip": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\Domen\\Stanje.cs",
+              "RelativeToolTip": "Domen\\Stanje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:33:00.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Prodavnica.cs",
+              "DocumentMoniker": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\Domen\\Prodavnica.cs",
+              "RelativeDocumentMoniker": "Domen\\Prodavnica.cs",
+              "ToolTip": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\Domen\\Prodavnica.cs",
+              "RelativeToolTip": "Domen\\Prodavnica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:31:20.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Sediste.cs",
+              "DocumentMoniker": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\Domen\\Sediste.cs",
+              "RelativeDocumentMoniker": "Domen\\Sediste.cs",
+              "ToolTip": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\Domen\\Sediste.cs",
+              "RelativeToolTip": "Domen\\Sediste.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:31:10.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Proizvod.cs",
+              "DocumentMoniker": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\Domen\\Proizvod.cs",
+              "RelativeDocumentMoniker": "Domen\\Proizvod.cs",
+              "ToolTip": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\Domen\\Proizvod.cs",
+              "RelativeToolTip": "Domen\\Proizvod.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:29:37.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\PRP_Termin_10\\Program.cs",
+              "RelativeDocumentMoniker": "PRP_Termin_10\\Program.cs",
+              "ToolTip": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\PRP_Termin_10\\Program.cs",
+              "RelativeToolTip": "PRP_Termin_10\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T10:46:47.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Broker.cs",
+              "DocumentMoniker": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\BrokerBazePodataka\\Broker.cs",
+              "RelativeDocumentMoniker": "BrokerBazePodataka\\Broker.cs",
+              "ToolTip": "C:\\Users\\Andrijana\\Downloads\\PRP_Termin_10\\PRP_Termin_10\\BrokerBazePodataka\\Broker.cs",
+              "RelativeToolTip": "BrokerBazePodataka\\Broker.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwJkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T10:27:52.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
